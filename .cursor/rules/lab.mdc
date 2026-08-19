@@ -1,0 +1,11 @@
+---
+description: Conventions for John Cursor Lab
+alwaysApply: true
+---
+
+Keep this repo a small local practice lab. Prefer TypeScript, Vite, and React.
+
+- Do not commit secrets, `.env` files, or customer data.
+- Keep the public README free of internal runbooks, ticket IDs, and Slack channels.
+- Prefer small, tested helpers in `src/lib` over logic buried in components.
+- Match the existing dark, serif visual language when changing the UI.

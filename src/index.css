@@ -1,0 +1,267 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c0c0d;
+  --bg-raise: #151517;
+  --line: #2a2a2e;
+  --text: #f4f1ea;
+  --muted: #9a958b;
+  --accent: #f4c38d;
+  --accent-dim: #f4c38d22;
+  --ok: #8fd9a8;
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #2a2118 0%, transparent 55%),
+    var(--bg);
+  color: var(--text);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-end;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--accent);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.lede {
+  margin: 12px 0 0;
+  color: var(--muted);
+  max-width: 42rem;
+  line-height: 1.5;
+  font-size: 1.05rem;
+}
+
+.stat {
+  min-width: 140px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  background: var(--bg-raise);
+}
+
+.stat strong {
+  display: block;
+  font-size: 1.8rem;
+  color: var(--accent);
+}
+
+.stat span {
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.78rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 20px;
+}
+
+@media (max-width: 860px) {
+  .hero,
+  .grid {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+}
+
+.panel {
+  background: var(--bg-raise);
+  border: 1px solid var(--line);
+  padding: 22px;
+}
+
+.panel h2 {
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+}
+
+.panel p.hint {
+  margin: 0 0 18px;
+  color: var(--muted);
+}
+
+.tasks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.tasks li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.tasks li:last-child {
+  border-bottom: 0;
+}
+
+.tasks label {
+  line-height: 1.4;
+}
+
+.tasks input {
+  margin-top: 4px;
+  accent-color: var(--accent);
+}
+
+.done {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+.add-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.add-row input {
+  flex: 1;
+  background: #0e0e10;
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 10px 12px;
+}
+
+.ghost,
+.primary {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--text);
+  padding: 10px 14px;
+}
+
+.primary {
+  background: var(--accent);
+  color: #1a140e;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+.primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.form input,
+.form textarea,
+.form select {
+  background: #0e0e10;
+  border: 1px solid var(--line);
+  color: var(--text);
+  padding: 10px 12px;
+  width: 100%;
+}
+
+.form textarea {
+  min-height: 72px;
+  resize: vertical;
+}
+
+.preview {
+  margin-top: 16px;
+  padding: 14px;
+  background: #0e0e10;
+  border: 1px dashed var(--line);
+  white-space: pre-wrap;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: #ddd6c8;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+}
+
+.status {
+  color: var(--ok);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.85rem;
+}
+
+.footer {
+  margin-top: 28px;
+  color: var(--muted);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.85rem;
+}
+
+.footer code {
+  color: var(--accent);
+}
