@@ -1,0 +1,119 @@
+{
+  "snapshot_id": "2026-08-27T00:32:00Z-apac-start",
+  "region": "APAC",
+  "shift": "start",
+  "captured_at_utc": "2026-08-27T00:32:00Z",
+  "lead": "John Gerbabuena",
+  "lead_timezone": "Asia/Manila",
+  "by_theme_taxonomy_version": "v2-2026-05-26",
+  "prior_snapshot_id": "2026-08-26T17:38:00Z-west-start",
+  "shift_window_hours": 6.9,
+  "truncated": true,
+  "by_theme_scope": "unassigned_newest_n25_not_scaled",
+  "data_source": "plain-mcp",
+  "totals": {
+    "open_todo": 844,
+    "assigned_human": 353,
+    "assigned_sam": 158,
+    "unassigned": 333,
+    "snoozed": 6992,
+    "done_since_prior_snapshot": 552,
+    "urgent_priority": 6,
+    "priority_1": 32,
+    "unassigned_24h_plus": 285,
+    "unassigned_7d_plus": 110,
+    "unassigned_new_reply": 137
+  },
+  "deltas": {
+    "open_todo_delta": -118,
+    "pool_delta": 2,
+    "human_assigned_delta": -119,
+    "sam_queue_delta": -1,
+    "snoozed_delta": 211
+  },
+  "throughput": {
+    "resolves": 552,
+    "arrivals": 434,
+    "net_throughput": 118,
+    "resolves_per_hour": 80.0,
+    "overnight_inflow_16_to_08_pht": 1140,
+    "note": "implied_done = WEST open + arrivals - current open (962+434-844). Includes TODO exits to DONE and SNOOZED. Plain DONE getThreads not used as a statusChangedAt filter. Diffed vs WEST start; no EMEA/EAST snapshot after WEST."
+  },
+  "by_theme": {
+    "refund": 8,
+    "payment_state_bug": 7,
+    "account_access": 7,
+    "other": 3
+  },
+  "by_age": {
+    "<4h": 40,
+    "4-24h": 140,
+    "24-48h": 113,
+    "48h+": 554
+  },
+  "arr": {
+    "unassigned_total": 333,
+    "ge_24h": 285,
+    "ge_7d": 110,
+    "density_pct": 85.6,
+    "new_reply": 137
+  },
+  "apac_pod_load": {
+    "Sheryll Letargo": 14,
+    "John Gerbabuena": 13,
+    "Faye Buenviaje": 11,
+    "Kemp Anecito": 9,
+    "Norie Esquebel": 8,
+    "Vina Luad": 5
+  },
+  "sam_no_reply": {
+    "sample_size": 25,
+    "ignored_sample": 14,
+    "handed_off_sample": 11,
+    "replied_sample": 7,
+    "ignored_rate_pct": 56,
+    "reason_distribution": {
+      "refund_ato": 7,
+      "account_access_block": 5,
+      "grok_linking": 2
+    }
+  },
+  "start_now": [
+    {
+      "ref": "T-F1197",
+      "id": "th_01M0GPQHM9542PAFD010QXA4MC",
+      "theme": "payment_state_bug",
+      "note": "P0 unassigned SuperGrok Heavy claim; still open from yesterday APAC huddle"
+    },
+    {
+      "ref": "T-F14314",
+      "id": "th_01M0XK05ME7JWJWJJNVJF05TXW",
+      "theme": "payment_state_bug",
+      "note": "Yesterday huddle still unassigned; customer says promised human reply never came"
+    },
+    {
+      "ref": "T-F17247",
+      "id": "th_01M109N9QK72Y697PEA4WX6F6D",
+      "theme": "refund"
+    },
+    {
+      "ref": "T-F17126",
+      "id": "th_01M105MT6T0G84D039FFX9BNHW",
+      "theme": "refund"
+    },
+    {
+      "ref": "T-F16823",
+      "id": "th_01M0ZX0H858VQZYMWS307WEJ8N",
+      "theme": "refund"
+    }
+  ],
+  "top_threads_by_age_confirmed": [
+    {
+      "ref": "T-D14621",
+      "id": "th_01KSJH2K3AA3VFZ03B0CSBB4R5",
+      "age_hours": 2232.3,
+      "note": "Nokia enterprise P0, assigned Tyler Bernstein; present on WEST oldest list"
+    }
+  ],
+  "notes": "Totals + age bands EXACT via Plain getThreads boundary counts at 2026-08-27T00:32:00Z (Billing Ticket lt_01KAF3QHV1740G0BHS63B1Q9SB). assigned_human = open_todo - unassigned - assigned_sam. Themes are unassigned newest n=25, not scaled. Skip CN-only (no-human-cn-user). Read-only Plain. Slack draft-only."
+}
