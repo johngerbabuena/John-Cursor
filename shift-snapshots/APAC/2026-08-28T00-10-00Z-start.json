@@ -1,0 +1,135 @@
+{
+  "snapshot_id": "2026-08-28T00:10:00Z-apac-start",
+  "region": "APAC",
+  "shift": "start",
+  "captured_at_utc": "2026-08-28T00:10:00Z",
+  "lead": "John Gerbabuena",
+  "lead_timezone": "Asia/Manila",
+  "by_theme_taxonomy_version": "v2-2026-05-26",
+  "prior_snapshot_id": "2026-08-27T00:32:00Z-apac-start",
+  "shift_window_hours": 23.6,
+  "truncated": true,
+  "by_theme_scope": "unassigned_newest_n25_not_scaled",
+  "data_source": "plain-mcp",
+  "totals": {
+    "open_todo": 734,
+    "assigned_human": 228,
+    "assigned_sam": 165,
+    "unassigned": 341,
+    "snoozed": 6757,
+    "done_since_prior_snapshot": 1970,
+    "urgent_priority": 5,
+    "priority_1": 33,
+    "unassigned_24h_plus": 296,
+    "unassigned_7d_plus": 111,
+    "unassigned_new_reply": 156
+  },
+  "deltas": {
+    "open_todo_delta": -110,
+    "pool_delta": 8,
+    "human_assigned_delta": -125,
+    "sam_queue_delta": 7,
+    "snoozed_delta": -235
+  },
+  "throughput": {
+    "resolves": 1970,
+    "arrivals": 1860,
+    "net_throughput": 110,
+    "resolves_per_hour": 83.4,
+    "overnight_inflow_16_to_08_pht": 1305,
+    "note": "implied_done = prior open + arrivals - current open (844+1860-734). Includes TODO exits to DONE and SNOOZED. Arrivals split: 544 (00:32Z-08:00Z) + 1305 (08:00Z-00:00Z) + 11 (after 00:00Z). Diffed vs yesterday APAC start; no WEST/EMEA/EAST snapshot after 2026-08-27T00:32:00Z."
+  },
+  "by_theme": {
+    "refund": 12,
+    "account_access": 6,
+    "payment_state_bug": 5,
+    "other": 2
+  },
+  "by_age": {
+    "<4h": 22,
+    "4-24h": 119,
+    "24-48h": 86,
+    "48h+": 509
+  },
+  "arr": {
+    "unassigned_total": 341,
+    "ge_24h": 296,
+    "ge_7d": 111,
+    "density_pct": 86.8,
+    "new_reply": 156
+  },
+  "apac_pod_load": {
+    "Sheryll Letargo": 10,
+    "John Gerbabuena": 9,
+    "Chelo Almazan": 5,
+    "Kemp Anecito": 5,
+    "Vina Luad": 5,
+    "Faye Buenviaje": 4
+  },
+  "sam_no_reply": {
+    "sample_size": 25,
+    "ignored_sample": 22,
+    "handed_off_sample": 15,
+    "replied_sample": 2,
+    "ignored_rate_pct": 88,
+    "reason_distribution": {
+      "refund_ato": 11,
+      "account_access_block": 6,
+      "grok_linking": 3,
+      "other": 2
+    }
+  },
+  "start_now": [
+    {
+      "ref": "T-F14314",
+      "id": "th_01M0XK05ME7JWJWJJNVJF05TXW",
+      "theme": "payment_state_bug",
+      "note": "Yesterday huddle still unassigned. SuperGrok Plus linked, Grok Bot usage not resetting. multiple-asked-for-human + T&S."
+    },
+    {
+      "ref": "T-F20482",
+      "id": "th_01M12QTMV4D8Z0P2YKKWMVHMV8",
+      "theme": "refund",
+      "note": "Customer rejected prior outcome. Sam Ignored + Handed off. Not TSE."
+    },
+    {
+      "ref": "T-F19765",
+      "id": "th_01M1261BBKJGA0GA9TNDD2KQWQ",
+      "theme": "refund",
+      "note": "Urgent fraud / stolen-card payment abuse. Sam Ignored. Confirm Atlas vs billing ownership."
+    },
+    {
+      "ref": "T-F19680",
+      "id": "th_01M1244Z0ZMS9SE371N2VBMTFD",
+      "theme": "refund",
+      "note": "Unexpected disputed charges. Sam Ignored + Handed off."
+    },
+    {
+      "ref": "T-F19283",
+      "id": "th_01M11VG6ED8ZXKFNCKEEPSD03W",
+      "theme": "refund",
+      "note": "Unauthorized charge / account verification. Sam Ignored + Handed off."
+    }
+  ],
+  "yesterday_huddle_followup": [
+    {
+      "ref": "T-F1197",
+      "id": "th_01M0GPQHM9542PAFD010QXA4MC",
+      "status": "SNOOZED",
+      "note": "Claimed overnight by Deacon Linkhorn. Do not reclaim."
+    },
+    {
+      "ref": "T-F14314",
+      "id": "th_01M0XK05ME7JWJWJJNVJF05TXW",
+      "status": "TODO",
+      "note": "Still unassigned. Claim first."
+    },
+    {
+      "ref": "T-F17247",
+      "id": "th_01M109N9QK72Y697PEA4WX6F6D",
+      "status": "DONE",
+      "note": "Closed overnight."
+    }
+  ],
+  "notes": "Totals + age bands EXACT via Plain getThreads boundary counts at 2026-08-28T00:10:00Z (Billing Ticket lt_01KAF3QHV1740G0BHS63B1Q9SB). assigned_human = open_todo - unassigned - assigned_sam. Age bands sum to 736 vs 734 open (live drift + boundary). Themes are unassigned newest n=25, not scaled. Skip CN-only (no-human-cn-user). T-F1197 no longer unassigned. Norie Esquebel email did not resolve. Read-only Plain. Slack draft-only."
+}
